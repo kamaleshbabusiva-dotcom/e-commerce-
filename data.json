@@ -1,0 +1,104 @@
+[
+    {
+        "id": 1,
+        "name": "Nova-X Phone 12",
+        "price": 12500,
+        "rating": 4.5,
+        "deliveryDays": 2,
+        "category": "phone",
+        "image": "https://img.freepik.com/free-photo/elegant-smartphone-composition_23-2149432152.jpg",
+        "location": { "lat": 12.9716, "lng": 77.5946, "address": "Indiranagar, Bangalore" },
+        "description": "Premium mid-range phone with a focused camera array.",
+        "comparison": [
+            { "store": "Amazon", "price": 12500, "delivery": "Tomorrow", "logo": "" },
+            { "store": "Flipkart", "price": 12999, "delivery": "3 Days", "logo": "" }
+        ],
+        "related": [
+            { "name": "Nova Case", "price": 499, "image": "" },
+            { "name": "45W Charger", "price": 1499, "image": "" }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Z-Core Mobile Lite",
+        "price": 14900,
+        "rating": 4.8,
+        "deliveryDays": 5,
+        "category": "phone",
+        "image": "https://img.freepik.com/free-vector/modern-smartphone-concept_23-2148479986.jpg",
+        "location": { "lat": 12.95, "lng": 77.58, "address": "Jayanagar, Bangalore" },
+        "description": "Extreme battery life for long gaming sessions.",
+        "comparison": [
+            { "store": "Relianace", "price": 14900, "delivery": "5 Days", "logo": "" }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Budget-Sync S1",
+        "price": 9500,
+        "rating": 3.9,
+        "deliveryDays": 1,
+        "category": "phone",
+        "image": "https://img.freepik.com/free-photo/technology-concept-with-smartphone_23-2148402241.jpg",
+        "location": { "lat": 12.98, "lng": 77.6, "address": "MG Road, Bangalore" },
+        "description": "Essential features with ultra-fast delivery."
+    },
+    {
+        "id": 4,
+        "name": "Elite-Audio Pro",
+        "price": 45000,
+        "rating": 4.9,
+        "deliveryDays": 2,
+        "category": "headphones",
+        "image": "https://img.freepik.com/free-photo/studio-shot-headphones-isolated_23-2148197175.jpg",
+        "location": { "lat": 12.91, "lng": 77.63, "address": "HSR Layout, Bangalore" },
+        "description": "Reference-grade audio with active neural noise cancellation.",
+        "comparison": [
+            { "store": "Croma", "price": 45000, "delivery": "2 Days", "logo": "" }
+        ],
+        "related": [
+            { "name": "X-Stand", "price": 2500, "image": "" }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "Swift-Call Prime",
+        "price": 13000,
+        "rating": 4.2,
+        "deliveryDays": 1,
+        "category": "phone",
+        "image": "https://img.freepik.com/free-photo/smartphone-mockup-with-blank-screen_23-2148310034.jpg",
+        "location": { "lat": 12.90, "lng": 77.60, "address": "JP Nagar, Bangalore" }
+    },
+    {
+        "id": 6,
+        "name": "Acoustic-Pure Max",
+        "price": 22000,
+        "rating": 4.4,
+        "deliveryDays": 1,
+        "category": "headphones",
+        "image": "https://img.freepik.com/free-sm/headphones-still-life_23-2148197176.jpg",
+        "location": { "lat": 12.97, "lng": 77.64, "address": "Koramangala, Bangalore" }
+    },
+    {
+        "id": 7,
+        "name": "Prime-Logic Max",
+        "price": 28900,
+        "rating": 4.9,
+        "deliveryDays": 1,
+        "category": "phone",
+        "description": "The flagship experience with no compromises.",
+        "image": "https://img.freepik.com/free-photo/smartphone-with-futuristic-screen-background_23-2148479987.jpg",
+        "location": { "lat": 12.99, "lng": 77.5, "address": "Malleshwaram, Bangalore" }
+    },
+    {
+        "id": 8,
+        "name": "Echo-Audio X",
+        "price": 5400,
+        "rating": 4.1,
+        "deliveryDays": 3,
+        "category": "headphones",
+        "image": "https://img.freepik.com/free-photo/close-up-wireless-headphones-table_23-2148197177.jpg",
+        "location": { "lat": 13.0, "lng": 77.6, "address": "Hebbal, Bangalore" }
+    }
+]

@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0e19;
+  --color-surface: #141927;
+  --color-surface-low: #0f131f; 
+  --color-surface-high: #1a1f2e;
+  --color-surface-highest: #202535;
+  --color-primary: #85adff;
+  --color-primary-container: #6e9fff;
+  --color-on-primary: #000000;
+  --color-secondary: #ac8aff;
+  --color-secondary-container: #5516be;
+  --color-tertiary: #9bffce;
+  --color-on-surface: #e8eafb;
+  --color-on-surface-variant: #a7aaba;
+  --color-outline-variant: rgba(68, 72, 85, 0.15);
+  
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Inter", sans-serif;
+
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-2xl: 48px;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.glass-panel {
+  background-color: rgba(32, 37, 53, 0.4);
+  backdrop-filter: blur(20px);
+}
+
+.tonal-surface-1 { background-color: var(--color-surface); }
+.tonal-surface-2 { background-color: var(--color-surface-highest); }
+
+.glow-primary {
+  box-shadow: 0 0 80px -20px rgba(133, 173, 255, 0.15);
+}
+
+.transition-smooth {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0px) scale(0.98);
+}

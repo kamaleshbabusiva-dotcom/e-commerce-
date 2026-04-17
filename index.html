@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRetail AI – Intelligent Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <div class="logo-box"></div>
+                <span>SmartRetail AI</span>
+            </div>
+            <ul class="nav-links">
+                <li id="navHome" class="active">Home</li>
+                <li id="navDash">Dashboard</li>
+            </ul>
+            <div class="ver">v2.0 Neural Matrix</div>
+        </nav>
+
+        <main class="content">
+            <!-- Home / Search View -->
+            <div id="viewHome" class="view">
+                <header>
+                    <h1>The <span class="accent">Intelligent</span> Selection.</h1>
+                    <p>AI Engine evaluating 1,200+ local and global retail points.</p>
+                </header>
+
+                <div class="search-section">
+                    <div class="modes">
+                        <button class="mode-btn" data-mode="cheap">💰 Cheapest</button>
+                        <button class="mode-btn active" data-mode="quality">⭐ Best Quality</button>
+                        <button class="mode-btn" data-mode="fast">⚡ Fastest</button>
+                    </div>
+                    <div class="search-box">
+                        <input type="text" id="userInput" placeholder="e.g. phone under 15000 fast delivery...">
+                        <button id="searchBtn">Calculate Optimal Choice</button>
+                    </div>
+                </div>
+
+                <div id="resultsArea" class="results-grid">
+                    <!-- Dynamic Results -->
+                </div>
+            </div>
+
+            <!-- Dashboard View -->
+            <div id="viewDash" class="view" style="display: none;">
+                <header>
+                    <h1>Retail <span class="accent">Analytics</span></h1>
+                    <p>Live inventory intelligence and price distribution.</p>
+                </header>
+
+                <div class="dash-grid">
+                    <div class="dash-card">
+                        <small>Total Catalog</small>
+                        <h2 id="dashTotal">0</h2>
+                    </div>
+                    <div class="dash-card">
+                        <small>Average Category Price</small>
+                        <h2 id="dashAvg">0</h2>
+                    </div>
+                    <div class="dash-card">
+                        <small>Highest Rated</small>
+                        <h2 id="dashBest" class="small-title">-</h2>
+                    </div>
+                    <div class="dash-card">
+                        <small>Efficiency Leader</small>
+                        <h2 id="dashFastest" class="small-title">-</h2>
+                    </div>
+                </div>
+
+                <div class="chart-section">
+                    <h3>Category Price Distribution</h3>
+                    <div id="priceChart" class="price-chart">
+                        <!-- Bar chart elements -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
